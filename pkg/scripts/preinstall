@@ -1,0 +1,5 @@
+#!/bin/zsh
+# Stop a running copy before its files are replaced.
+[[ "$3" == "/" ]] || exit 0
+/bin/launchctl bootout system/com.logiccontentmanager 2>/dev/null || true
+exit 0

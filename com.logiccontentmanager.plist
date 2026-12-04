@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.logiccontentmanager</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/logiccontentmanager/logiccontentmanager</string>
+		<string>-library</string>
+		<string>/Users/Shared/Logic Pro Library.bundle</string>
+		<string>-archive</string>
+		<string>/usr/local/logiccontentmanager/logiclibrary.tar.zst</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>30</integer>
+	<key>StandardOutPath</key>
+	<string>/var/log/logiccontentmanager.log</string>
+	<key>StandardErrorPath</key>
+	<string>/var/log/logiccontentmanager.log</string>
+</dict>
+</plist>
